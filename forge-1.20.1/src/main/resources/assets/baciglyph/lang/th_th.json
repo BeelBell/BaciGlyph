@@ -1,0 +1,17 @@
+{
+  "key.categories.baciglyph": "Bacillus: BaciGlyph",
+  "key.baciglyph.open_settings": "เปิดหน้าต่างตั้งค่าฟอนต์",
+  "screen.baciglyph.title": "Bacillus: BaciGlyph - ตั้งค่าฟอนต์",
+  "screen.baciglyph.enable": "เปิดใช้งาน BaciGlyph",
+  "screen.baciglyph.skip_ascii": "คงฟอนต์อังกฤษเดิม",
+  "screen.baciglyph.open_folder": "เปิดโฟลเดอร์",
+  "screen.baciglyph.refresh": "รีเฟรช",
+  "screen.baciglyph.delete": "ลบฟอนต์",
+  "screen.baciglyph.import_google": "เพิ่มจาก Google Fonts",
+  "screen.baciglyph.reset": "รีเซ็ตค่า",
+  "screen.baciglyph.apply": "บันทึกและรีโหลด",
+  "screen.baciglyph.done": "เสร็จสิ้น",
+  "screen.baciglyph.google_hint": "วางลิงก์ Google Fonts หรือชื่อฟอนต์ (เช่น Prompt)",
+  "screen.baciglyph.preview_label": "ตัวอย่าง (ลากไฟล์ .ttf/.otf มาวางได้):",
+  "screen.baciglyph.preview_sample": "กิ่ กี่ กี้ กี๊ กี๋ ปุ๊บปั๊บ สวัสดี BaciGlyph 123"
+}

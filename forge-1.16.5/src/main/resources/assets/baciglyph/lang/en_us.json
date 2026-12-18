@@ -1,0 +1,17 @@
+{
+  "key.categories.baciglyph": "Bacillus: BaciGlyph",
+  "key.baciglyph.open_settings": "Open Font Settings",
+  "screen.baciglyph.title": "Bacillus: BaciGlyph - Font Settings",
+  "screen.baciglyph.enable": "BaciGlyph",
+  "screen.baciglyph.skip_ascii": "Keep Vanilla English",
+  "screen.baciglyph.open_folder": "Open Folder",
+  "screen.baciglyph.refresh": "Refresh",
+  "screen.baciglyph.delete": "Delete",
+  "screen.baciglyph.import_google": "Import Google Font",
+  "screen.baciglyph.reset": "Reset",
+  "screen.baciglyph.apply": "Apply & Reload",
+  "screen.baciglyph.done": "Done",
+  "screen.baciglyph.google_hint": "Google Fonts URL or name (e.g. Prompt)",
+  "screen.baciglyph.preview_label": "Preview (Drop .ttf/.otf files here):",
+  "screen.baciglyph.preview_sample": "กิ่ กี่ กี้ กี๊ กี๋ ปุ๊บปั๊บ สวัสดี BaciGlyph 123"
+}

@@ -1,9 +1,9 @@
 {
   "pack": {
-    "pack_format": 46,
-    "supported_formats": [46, 97],
-    "min_format": 46,
-    "max_format": 97,
+    "pack_format": 15,
+    "supported_formats": [15, 999],
+    "min_format": 15,
+    "max_format": 999,
     "description": [
       { "text": "Bacillus: ", "color": "#22C55E", "bold": true },
       { "text": "BaciGlyph", "color": "#A3E635", "bold": true },
@@ -11,6 +11,16 @@
         "text": "\nแก้สระลอย & เปลี่ยนฟอนต์ไทย",
         "color": "#D9F99D",
         "bold": false
+      }
+    ]
+  },
+  "overlays": {
+    "entries": [
+      {
+        "formats": [32, 999],
+        "min_format": 32,
+        "max_format": 999,
+        "directory": "overlay_1_20_5"
       }
     ]
   }

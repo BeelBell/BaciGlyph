@@ -1,0 +1,15 @@
+{
+    "providers": [
+        {
+            "type": "ttf",
+            "file": "baciglyph:thai_smooth.ttf",
+            "shift": [
+                0.0,
+                1.5
+            ],
+            "size": 11.0,
+            "oversample": 4.0,
+            "skip": " !\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~"
+        }
+    ]
+}

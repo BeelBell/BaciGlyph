@@ -1,0 +1,17 @@
+{
+  "pack": {
+    "pack_format": 46,
+    "supported_formats": [46, 97],
+    "min_format": 46,
+    "max_format": 97,
+    "description": [
+      { "text": "Bacillus: ", "color": "#22C55E", "bold": true },
+      { "text": "BaciGlyph", "color": "#A3E635", "bold": true },
+      {
+        "text": "\nแก้สระลอย & เปลี่ยนฟอนต์ไทย",
+        "color": "#D9F99D",
+        "bold": false
+      }
+    ]
+  }
+}

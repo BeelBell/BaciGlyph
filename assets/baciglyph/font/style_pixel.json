@@ -1,0 +1,14 @@
+{
+    "providers": [
+        {
+            "type": "bitmap",
+            "file": "baciglyph:font/thai_pixel.png",
+            "height": 11,
+            "ascent": 9,
+            "chars": [
+                "กขฃคฅฆงจ",
+                "ฉชซฌญฎฏฐ"
+            ]
+        }
+    ]
+}
